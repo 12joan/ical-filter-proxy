@@ -8,5 +8,5 @@ gem 'puma', '~> 8.1', require: false
 group :development, :test do
   gem 'rspec', '~> 3.13', require: false
   gem 'rspec_junit_formatter', '~> 0.6', require: false
-  gem 'webmock', '~> 3.26', require: false
+  gem 'webmock', '~> 4.4', require: false
 end
